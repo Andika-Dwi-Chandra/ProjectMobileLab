@@ -10,6 +10,7 @@ import android.view.ViewGroup
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import com.example.andika_3tia.Home.pertemuan_10.TenthActivity
 import com.example.andika_3tia.Home.pertemuan_5.LimaActivity
 import com.example.andika_3tia.Home.pertemuan_6.EnamActivity
 import com.example.andika_3tia.Home.pertemuan_9.NinthActivity
@@ -86,6 +87,9 @@ class HomeFragment : Fragment() {
         }
         binding.btnToSembilan.setOnClickListener {
             startActivity(Intent(requireContext(), NinthActivity::class.java))
+        }
+        binding.btnSepuluh.setOnClickListener {
+            startActivity(Intent(requireContext(), TenthActivity::class.java))
         }
         binding.btnLogout.setOnClickListener {
             AlertDialog.Builder(requireContext())
