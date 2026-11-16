@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.andika_3tia.Home.HomeFragment
 import com.example.andika_3tia.Message.MessageFragment
 import com.example.andika_3tia.More.MoreFragment
+import com.example.andika_3tia.Note.NoteFragment
 import com.example.andika_3tia.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -43,6 +44,11 @@ class BaseActivity : AppCompatActivity() {
 
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+//                    Toast.makeText(this, "More Clicked", Toast.LENGTH_SHORT).show()
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
 //                    Toast.makeText(this, "More Clicked", Toast.LENGTH_SHORT).show()
                     true
                 }
